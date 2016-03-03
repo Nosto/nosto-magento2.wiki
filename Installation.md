@@ -4,7 +4,7 @@ The preferred way of installing the extension is via Composer. If you don't have
 
 After the packages are installed you still need to enable the module by running following commands inside Magento's installation base directory. Before running the bin/magento command make sure the file is executable. 
 
-```bin/magento module:enable Nosto_Tagging --clear-static-content```
+```bin/magento module:enable --clear-static-content Nosto_Tagging```
 
 ```bin/magento setup:upgrade```
 
