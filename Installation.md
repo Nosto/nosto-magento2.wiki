@@ -1,6 +1,6 @@
-Currently the only way of installing the extension is via [Composer](https://getcomposer.org/). If you don't have composer installed yet you can get it by following [these instructions](https://getcomposer.org/doc/00-intro.md). It's recommended to install composer globally. Once you have composer installed you can install Nosto extension (nosto/magento2-extension).
+Currently the only way of installing the extension is via [Composer](https://getcomposer.org/). If you don't have composer installed yet you can get it by following [these instructions](https://getcomposer.org/doc/00-intro.md). It's recommended to install composer globally. Once you have composer installed you can install Nosto extension (nosto/module-nostotagging).
 
-```composer require nosto/magento2-extension```
+```composer require nosto/module-nostotagging```
 
 After the packages are installed you still need to enable the module by running following commands inside Magento's installation base directory. Before running the bin/magento command make sure the file is executable. 
 
