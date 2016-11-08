@@ -13,3 +13,5 @@ After the packages are installed you still need to enable the module by running 
 You might need to change file permissions or ownership of the generated files after the installation.
 
 After running the commands above you can login to the store admin. You will find Nosto -link under Marketing section. 
+
+[![asciicast](https://asciinema.org/a/5008700lv8agyc29wfbrk71gb.png)](https://asciinema.org/a/5008700lv8agyc29wfbrk71gb?speed=5)
