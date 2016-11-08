@@ -8,6 +8,6 @@ After the packages are installed you still need to enable the module by running 
 
 ```bin/magento setup:upgrade```
 
-You might need to change file permissions or ownership of the generated files after the installation.  
+You might need to change file permissions or ownership of the generated files after the installation. We also recommend that you clear the cache before configuring Nosto.   
 
-After running the commands above you can login to the store admin. You will find Nosto -link from the main navigation bar.
+After running the commands above you can login to the store admin. You will find Nosto -link under Marketing section. 
