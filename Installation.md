@@ -8,7 +8,7 @@ After the packages are installed you still need to enable the module by running 
 
 ```bin/magento setup:upgrade```
 
-```bin/magento cache:clean````
+```bin/magento cache:clean```
 
 You might need to change file permissions or ownership of the generated files after the installation.
 
