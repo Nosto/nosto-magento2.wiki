@@ -10,6 +10,8 @@ After the packages are installed you still need to enable the module by running 
 
 ```bin/magento cache:clean```
 
+```bin/magento setup:di:compile```
+
 You might need to change file permissions or ownership of the generated files after the installation.
 
 After running the commands above you can login to the store admin. You will find Nosto -link under Marketing section. 
