@@ -1,5 +1,3 @@
-# Overriding product data
-
 In order to modify the product data that is sent to Nosto you must create a small Magento 2 module. By creating a M2 module you can override the product model in a way that the modifications take place in API calls, exports and in the tagging. The extension requires only 5 files to work.
 
 First create following a directory / path: `app/code/My/Nosto`. Note that there's no need for channel (core, community or local) anymore.
