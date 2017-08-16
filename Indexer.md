@@ -1,5 +1,5 @@
 # Magento 2 indexer and Mview
-In Nosto extension version 2.3.0 we introduced a custom indexer (not to be confused with Nosto indexer). Custom indexer will replace the event observers and console command for synchronizing product data to Nosto.
+In Nosto extension version 2.3.0 we introduced a custom indexer. Custom indexer will replace the event observers and console command for synchronizing product data to Nosto.
 
 ### Basic idea of a Magento indexer
 Indexer (as the name implies) does data indexing. In Nosto's case it indexes product data to Nosto. In practise it sends the product data to Nosto via API.
