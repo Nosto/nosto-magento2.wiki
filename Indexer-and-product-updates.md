@@ -11,3 +11,8 @@ In case you're doing lot of product updates or batch updates we suggest to set t
 All indexers and their mode (including Nosto indexer) can be found from store admin “System” > “Index management”. More tech details about the indexer and mview can be found here: http://devdocs.magento.com/guides/v2.1/extension-dev-guide/indexing.html
 
 ![index_management___tools___system___magento_admin](https://user-images.githubusercontent.com/15191701/29363535-0f27b212-8299-11e7-9f31-ff9b5dd9a922.png)
+
+### Advanced pricing (Magento 2 Community Edition)
+Magento Community Edition's advanced (scheduled) pricing doesn't trigger the indexer when a scheduled price becomes active. Nosto extension updates products having advanced pricing via cron job. For this reason you must have [Magento Cron](http://devdocs.magento.com/guides/v2.1/config-guide/cli/config-cli-subcommands-cron.html) running on your server.
+
+
