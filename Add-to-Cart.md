@@ -26,6 +26,8 @@ A common way to implement the functionality of adding variation directly to cart
       </select>
     </label>
   </div>
-  <button onclick="Nosto.addProductToCart(document.getElementById('selected_sku').value, this);return false;" class="nosto-btn"><img src="$!props.display.buyButtonIcon.url" width="15" height="15"></button>
+  <button onclick="Nosto.addProductToCart(document.getElementById('selected_sku').value, this);return false;" class="nosto-btn">
+    <img src="$!props.display.buyButtonIcon.url" width="15" height="15">
+  </button>
 #end
 ```
