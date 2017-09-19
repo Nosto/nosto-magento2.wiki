@@ -8,3 +8,6 @@ brew install php70-pcntl
 ```
 
 Once installed, simply reference the `ast.so` and `pcntl.so` shared libraries in your `php.ini`.
+
+##indexer
+After updating the MView.xml, you have to switch from "Update on save" to "Update by schedule" once to create the database triggers.
