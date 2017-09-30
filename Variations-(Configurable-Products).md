@@ -29,5 +29,8 @@ It is recommended that you use a production grade full-page caching mechanism (F
 
 Once variations are enabled, you will be able to preview by navigating any product page and previewing it by appending `nostodebug=true` to the URLs query string.
 
+![Preview Variations](https://user-images.githubusercontent.com/327432/31045753-0d4f01e8-a5f3-11e7-9b42-300631932c5a.png)
+
+
 
 
