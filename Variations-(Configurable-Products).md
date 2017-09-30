@@ -25,6 +25,15 @@ Once variations are enabled, you will be able to preview by navigating any produ
 
 * **Identifier**: The identifier of the variant is the internal Magento identifier of the configurable product.
 
+
+### Can variations be added to cart directly?
+
+The usual add-to-cart functionality provided by the extension has been amended to also support adding an individual variation to cart.
+
+`Nosto.addSkuToCart({productId: "<product-id>", skuId: "<variant-id>"});`
+
+The function takes an object with the first argument being the identifier of the parent product, while the second argument is the identifier of the actual variant being added to the cart.
+
 ## Enabling / Disabling Variations
 
 Variations (since `2.3.6`) are enabled by default. You can toggle the variations by navigating to the advanced settings and toggling **Enable Variations** under the **Feature Flags** section.
