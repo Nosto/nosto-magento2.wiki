@@ -34,6 +34,8 @@ The usual add-to-cart functionality provided by the extension has been amended t
 
 The function takes an object with the first argument being the identifier of the parent product, while the second argument is the identifier of the actual variant being added to the cart.
 
+→ Learn more about the [Add to Cart](https://github.com/Nosto/nosto-magento2/wiki/Add-to-Cart)
+
 ## Enabling / Disabling Variations
 
 Variations (since `2.3.6`) are enabled by default. You can toggle the variations by navigating to the advanced settings and toggling **Enable Variations** under the **Feature Flags** section.
