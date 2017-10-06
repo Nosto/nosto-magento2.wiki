@@ -6,7 +6,13 @@ Nosto supports multiple currencies by dynamically converting the catalog prices 
 
 If your store view allows retailers to purchase in multiple currencies, the extension will automatically begin using the exchange rates.
 
-Nosto extension will automatically detect if your Magento 2 setup uses multiple currencies. Exchange rates will be automatically synchronized to Nosto over API and the variation tagging will automatically use the visitor's active currency. There's no need to change any settings in Magento 2 or in Nosto extension to enable multi-currency in Nosto recommendations.
+Exchange rates are be automatically synchronized with Nosto and the recommendations use these rates to dynamically convert the catalog prices from the store's base currency to the customer's active currency.
+
+The customer's active currency is denoted by some embedded semantic markup on all pages. The semantic markup resembles the following snippet:
+
+```
+<div class="nosto_variation" style="display: none;">EUR</div>
+```
 
 ## Enabling / Disabling Multi-Currency
 
