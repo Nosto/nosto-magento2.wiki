@@ -6,6 +6,8 @@ Nosto supports multiple currencies by dynamically converting the catalog prices 
 
 If your store view allows retailers to purchase in multiple currencies, the extension will automatically begin using the exchange rates.
 
+![Multiple Currencies](https://user-images.githubusercontent.com/327432/31316109-2ab18b2e-ac2f-11e7-9230-576dbec556c5.png)
+
 If your store has multiple store views and each store view has a different currency, the multi-currency is not required and you simply need a separate account for each store view.
 
 Exchange rates are be automatically synchronized with Nosto and the recommendations use these rates to dynamically convert the catalog prices from the store's base currency to the customer's active currency.
