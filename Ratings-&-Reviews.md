@@ -6,7 +6,7 @@ The rating values can also be used to show star-ratings in your recommendation a
 
 ## Enabling / Disabling Rating-Value & Review-Count Metadata
 
-The ratings and reviews metadata collection are **disabled by default**. You can toggle the ratings and reviews metadata collection by navigating to the configuration page and toggling **Ratings source** to **Magento's native product reviews** under the **Ratings & Reviews** section.
+The ratings and reviews metadata collection are **enabled by default**. You can toggle the ratings and reviews metadata collection by navigating to the configuration page and toggling **Enable Ratings & Reviews** under the **Feature Flags** section.
 
 <img width="1440" alt="screen shot 2017-10-24 at 11 43 29" src="https://user-images.githubusercontent.com/327432/32275229-1c85d978-bf13-11e7-996d-b11405eb2382.png">
 
