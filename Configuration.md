@@ -1,5 +1,18 @@
 The extension can be configured by navigating to Stores > Configuration > Services > Nosto.
 
+## Image Options
+
+This option determines which of the Magento image types is to be used for the product images in Nosto. By default, it is the "Base Image".
+
+![screen shot 2017-11-02 at 16 30 48](https://user-images.githubusercontent.com/327432/32331319-3ba56b2e-bfeb-11e7-8278-f846d4372c72.png)
+
+This panel has tree image version to choose from:
+
+* Base Image: The base image is the image version used as the main image on the product detail page.
+* Small Image: The small image is the image version used as in the product listings such as category pages and search results.
+* Thumbnail: The thumbnail is the image version used as the small image in shopping carts such the cart page or sidebar cart implementations
+The extension always fetches the original version of the image and not a resized one. Nosto stores a copy of the original image and resizes, crops and saves the thumbnail to it's CDN.
+
 ## Feature Flags
 
 The feature-flags section can be used to toggle off different features. Certain features have a noticeable performance impact and you may need to toggle them off if you aren't leveraging the feature.
