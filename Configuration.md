@@ -8,10 +8,9 @@ This option determines which of the Magento image types is to be used for the pr
 
 This panel has tree image version to choose from:
 
-* Base Image: The base image is the image version used as the main image on the product detail page.
-* Small Image: The small image is the image version used as in the product listings such as category pages and search results.
-* Thumbnail: The thumbnail is the image version used as the small image in shopping carts such the cart page or sidebar cart implementations
-The extension always fetches the original version of the image and not a resized one. Nosto stores a copy of the original image and resizes, crops and saves the thumbnail to it's CDN.
+* **Base Image**: The base image is the image version used as the main image on the product detail page.
+* **Small Image**: The small image is the image version used as in the product listings such as category pages and search results.
+* **Thumbnail**: The thumbnail is the image version used as the small image in shopping carts such the cart page or sidebar cart implementations
 
 ## Feature Flags
 
