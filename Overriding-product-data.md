@@ -42,8 +42,7 @@ class Load implements ObserverInterface
     }
 
     /**
-     * Event handler for the "catalog_product_save_after" and  event.
-     * Sends a product update API call to Nosto.
+     * Observer for "nosto_product_load_after" event
      *
      * @param Observer $observer
      * @return void
