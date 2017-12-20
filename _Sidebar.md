@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/Nosto/nosto-magento2/wiki/Getting-Started)
 * [Configuring](https://github.com/Nosto/nosto-magento2/wiki/Configuring)
 * Guides
+  * [Variations (Configurable Products)](https://github.com/Nosto/nosto-magento2/wiki/Variations-(Configurable-Products))
   * [Managing Blocks](https://github.com/Nosto/nosto-magento/wiki/Managing-Blocks)
   * [Overriding Product Data](https://github.com/Nosto/nosto-magento2/wiki/Overriding-Product-Data)
 * Features
@@ -16,4 +17,4 @@
   * Yotpo (Unsupported)
   * Klarna (Unsupported)
 * [FAQ](https://github.com/Nosto/nosto-magento2/wiki/FAQ)
-* [Developing & Contributing](https://github.com/Nosto/nosto-magento/wiki/Developing)
+* [Developing & Contributing](https://github.com/Nosto/nosto-magento2/wiki/Developing)
