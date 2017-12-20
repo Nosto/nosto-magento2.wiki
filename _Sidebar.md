@@ -7,7 +7,7 @@
 * Features
   * [Variations (Configurable Products)](https://github.com/Nosto/nosto-magento2/wiki/Variations-(Configurable-Products))
   * [Add to Cart](https://github.com/Nosto/nosto-magento2/wiki/Add-to-Cart)
-  * Indexer
+  * Indexer (Undocumented)
   * Customer Group Pricing (Unsupported)
   * [Supplier Cost & Inventory Level](https://github.com/Nosto/nosto-magento2/wiki/Supplier-Cost-&-Inventory-Level)
   * [Restore Cart Link](https://github.com/Nosto/nosto-magento2/wiki/Restore-Cart-Link)
