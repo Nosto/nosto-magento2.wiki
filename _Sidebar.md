@@ -3,9 +3,9 @@
 * [Configuring](https://github.com/Nosto/nosto-magento2/wiki/Configuring)
 * Guides
   * [Managing Blocks](https://github.com/Nosto/nosto-magento/wiki/Managing-Blocks)
-  * [Overriding Product Data](https://github.com/Nosto/nosto-magento/wiki/Overriding-Product-Data)
+  * [Overriding Product Data](https://github.com/Nosto/nosto-magento2/wiki/Overriding-Product-Data)
 * Features
-  * [Add to Cart](sto/nosto-magento/wiki/Add-to-Cart)
+  * [Add to Cart](sto/nosto-magento2/wiki/Add-to-Cart)
   * Indexer
   * Customer Group Pricing (Unsupported)
   * [Supplier Cost & Inventory Level](https://github.com/Nosto/nosto-magento2/wiki/Supplier-Cost-&-Inventory-Level)
