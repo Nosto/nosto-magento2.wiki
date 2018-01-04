@@ -4,6 +4,7 @@
 * Guides
   * Managing Blocks (Undocumented)
   * [Overriding Product Data](Overriding-Product-Data)
+  * [Developing & Contributing](Developing)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
@@ -14,7 +15,6 @@
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
 * Integrations
-  * Yotpo (Unsupported)
-  * Klarna (Unsupported)
+  * Using Yotpo (Unsupported)
+  * Using Klarna (Unsupported)
 * [FAQ](FAQ)
-* [Developing & Contributing](Developing)
