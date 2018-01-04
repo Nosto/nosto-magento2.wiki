@@ -3,7 +3,7 @@ Nosto for Magento natively supports variations.
 ![2.3.6](https://img.shields.io/badge/nosto-2.3.6-green.svg)
 
 
-#### What are variations?
+### What are variations?
 
 For example, you might sell a t-shirt with two options, such as size and color. The size option might have three option values: small, medium, or large. The color option might have two option values: blue or green. A variant from these options could be a small, blue t-shirt.
 
