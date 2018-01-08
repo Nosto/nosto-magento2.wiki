@@ -8,11 +8,10 @@ The rating values can also be used to show star-ratings in your recommendation a
 
 The ratings and reviews metadata collection are **enabled by default**. You can toggle the ratings and reviews metadata collection by navigating to the configuration page and toggling **Enable Ratings & Reviews** under the **Feature Flags** section.
 
-<img width="1440" alt="screen shot 2017-10-24 at 11 43 29" src="https://user-images.githubusercontent.com/327432/32275229-1c85d978-bf13-11e7-996d-b11405eb2382.png">
+![](https://user-images.githubusercontent.com/327432/32275229-1c85d978-bf13-11e7-996d-b11405eb2382.png)
 
 ## Verifying
 
 Once you've enabled the rating and reviews metadata, you should be able to see the new product metadata collected by Nosto.
 
-<img width="1440" alt="Verifying Rating & Review Tagging" src="https://user-images.githubusercontent.com/327432/32275127-b163db40-bf12-11e7-9e3b-c15fe8dfecfb.png">
-
+![Verifying Rating & Review Tagging](https://user-images.githubusercontent.com/327432/32275127-b163db40-bf12-11e7-9e3b-c15fe8dfecfb.png)
