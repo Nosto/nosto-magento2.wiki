@@ -1,8 +1,8 @@
-## Adding variations to cart ![2.0.0-RC1](https://img.shields.io/badge/nosto-2.0.0--RC1-green.svg)
+Nosto supports a quick-buy function straight from within its recommendations. This feature will be referred to as the add-to-cart feature henceforth. As of version 3.0.0, it's possible to add variations (configurable products) directly to cart from recommendations.
 
-As of version 2.0.0-RC1, it's possible to add variations (SKUs) directly to cart from recommendations. 
+![2.0.0-RC1](https://img.shields.io/badge/nosto-2.0.0--RC1-green.svg)
 
-_The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts._
+> **Note:** The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts.
 
 In order to do this, you must pass the product id of the actual variation `Nosto.addSkuToCart` method.
 
