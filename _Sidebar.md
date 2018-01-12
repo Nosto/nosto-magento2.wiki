@@ -8,7 +8,7 @@
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
-  * Indexer (Undocumented)
+  * [Indexer](Indexer)
   * Customer Group Pricing (Unsupported)
   * [Supplier Cost & Inventory Level](Supplier-Cost-&-Inventory-Level)
   * [Restore Cart Link](Restore-Cart-Link)
