@@ -1,4 +1,4 @@
-# Personalization for Magento
+# Personalization for Magento 2
 
 Increase your conversion rate and average order value by delivering your customers personalized product recommendations throughout their shopping journey.
 
