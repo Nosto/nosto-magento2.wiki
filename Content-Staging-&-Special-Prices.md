@@ -4,7 +4,7 @@
 
 Nosto for Magento2 supports the Magento2 EE Content Staging feature. Magento's Content Staging feature allows you to plan promotions in a timeline. We recommend that you read [Magento's User Guide on Content Staging](http://docs.magento.com/m2/ee/user_guide/cms/content-staging.html)
 
-## Special Prices:
+## Special Prices
 
 Nosto for Magento2 supports special prices. Special prices for products allow prices to be automatically changed during a timeframe. We recommend that you read [Magento's User Guide on Special Prices](http://docs.magento.com/m2/ce/user_guide/catalog/product-price-special.html)
 
