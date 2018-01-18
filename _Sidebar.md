@@ -5,6 +5,7 @@
   * Managing Blocks (Undocumented)
   * [Overriding Product Data](Overriding-Product-Data)
   * [Developing & Contributing](Developing)
+  * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
