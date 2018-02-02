@@ -1,1 +1,1 @@
-If you like hacking on Magento or PHP in general, we'd love to have you aboard. [Apply now, we're hiring!](https://nosto.simplicant.com/jobs/23246/detail)
+![Magento - Year in Review 2017](http://pages.nosto.com/rs/339-ZHG-780/images/SIGNATURE_Magento.png)
