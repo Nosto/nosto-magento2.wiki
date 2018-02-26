@@ -2,6 +2,7 @@
 * [Getting Started](Getting-Started)
 * [Configuring](Configuring)
 * Guides
+  * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
   * [Overriding Product Data](Overriding-Product-Data)
   * [Developing & Contributing](Developing)
