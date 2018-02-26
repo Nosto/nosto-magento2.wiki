@@ -2,7 +2,7 @@
 * [Getting Started](Getting-Started)
 * [Configuring](Configuring)
 * Guides
-  * Managing Blocks (Undocumented)
+  * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
   * [Overriding Product Data](Overriding-Product-Data)
   * [Developing & Contributing](Developing)
   * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
