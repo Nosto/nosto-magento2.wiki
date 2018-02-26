@@ -17,7 +17,10 @@ The minimal steps required to add a new theme in the Magento system are the foll
  ```
 - Add a declaration file `theme.xml` 
 	``` xml
-	theme
+    <theme xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Config/etc/theme.xsd">
+         <title>You theme name</title> <!-- your theme's name -->
+         <parent>Magento/blank</parent> <!-- the parent theme, in case your theme inherits from an existing theme -->
+    </theme>```
 - Add `registration.php`.
      ``` php
      <?php
