@@ -26,7 +26,7 @@ The minimal steps required to add a new theme in the Magento system are the foll
      <?php
          \Magento\Framework\Component\ComponentRegistrar::register(
               \Magento\Framework\Component\ComponentRegistrar::THEME,
-              'frontend/<vendor>/<theme name>',
+              'frontend/<vendor>/<theme_name>',
               __DIR__
          );
      ```
@@ -92,3 +92,22 @@ In the path `app/design/frontend/<vendor>/<theme_name>/Nosto_Tagging` we need to
 Clear cache and visit Magento's FrontEnd, and you should see the text in Nosto's element.
 
 ![screen shot 2018-02-26 at 14 31 16](https://user-images.githubusercontent.com/2778820/36670715-ca1c7868-1b01-11e8-9c69-e0bed2dfbe3a.png)
+
+## Moving Blocks Position
+In order to move a block inside a page, we need to set the tag `move` in out layout file. <br>
+Navigate to `app/design/frontend/<vendor>/<theme_name>/Nosto_Tagging/layout/default.xml` and define which block you will move to where. e.g.:
+
+```xml
+<body>
+     <move element="nosto.page.home1" destination="header.container" as="new_alias" before="-" after="-"/>
+</body
+```
+
+- The tag above will move the `nosto.page.home1` block to the very top of the page.
+- Set the destination container in the `destination` element
+- Set the new alias in the `as` element
+- You can also set the order using the `before` and after `elements` to move inside the same container
+- Additionally, you can find the Nosto block names in the xml files under the `%magento_installation_path%/vendor/nosto/module-nostotagging/view/frontend/layout` directory
+
+<img width="1439" alt="screen shot 2018-02-26 at 17 19 06" src="https://user-images.githubusercontent.com/2778820/36678371-370b9352-1b19-11e8-9de3-6250ea6abf94.png">
+
