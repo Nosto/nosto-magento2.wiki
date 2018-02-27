@@ -5,6 +5,7 @@
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Extending Nosto's Module](https://github.com/Nosto/nosto-magento2/wiki/Extending-Nosto's-Module)
   * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
+  * [Create a Storefront Child Theme](https://github.com/Nosto/nosto-magento2/wiki/Create-a-storefront-child-theme)
   * [Overriding Product Data](Overriding-Product-Data)
   * [Developing & Contributing](Developing)
   * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
