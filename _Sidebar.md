@@ -3,6 +3,7 @@
 * [Configuring](Configuring)
 * Guides
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
+  * [Extending Nosto's Module](https://github.com/Nosto/nosto-magento2/wiki/Extending-Nosto's-Module)
   * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
   * [Overriding Product Data](Overriding-Product-Data)
   * [Developing & Contributing](Developing)
