@@ -1,5 +1,3 @@
-# Extending Nosto's Module
-
 In order to extend Nosto, we can create a new Magento 2 module that will override the `vendor` files.
 
 ## Directory Structure
