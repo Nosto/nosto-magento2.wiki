@@ -6,8 +6,12 @@ Set application to development mode with
 bin/magento deploy:mode:set developer
 ```
 
+In case you are using one of Magento's built in themes, you need to create a child theme. It is required that you have a theme defined in the `app/design/frontend` directory in order to modify the positioning of Nosto's blocks. <br> 
+Notice that any Widget that has been previously defined in Magento's Backend will have to be recreated in the child theme as well. <br>
+If you already have a custom theme, go to [Managing Blocks](#managing-blocks)
+
 ### Create a storefront theme
-Do not directly modify Magento's built in themes, instead create a new custom theme, if you haven't already.
+Do not directly modify Magento's built in themes, instead create a new custom theme.
 
 The minimal steps required to add a new theme in the Magento system are the following:
 
@@ -59,7 +63,7 @@ In order to identify which block, or which template is being used in Magento's f
 Your frontend now should look like this:
 ![screen shot 2018-02-26 at 11 52 47](https://user-images.githubusercontent.com/2778820/36664059-349c6272-1aec-11e8-9a8e-ecebd0a616d2.png)
 
-## Add Layout and Template Files
+## Add Layout and Template Files - Overriding
 After identifying which template we want to override, in this example we will use the `element.phtml` template,
 we will now look at it's layout file located in the `Vendor\Nosto` folder of your Magento 2 Installation.
 
@@ -95,17 +99,17 @@ Clear cache and visit Magento's FrontEnd, and you should see the text in Nosto's
 
 ## Moving Blocks Position
 In order to move a block inside a page, we need to set the tag `move` in out layout file. <br>
-Navigate to `app/design/frontend/<vendor>/<theme_name>/Nosto_Tagging/layout/default.xml` and define which block you will move to where. e.g.:
+Navigate to `app/design/frontend/<vendor>/<theme_name>/Nosto_Tagging/layout` and use the corresponding xml file to define which block you will move to where. In this case, let's use the `default.xml` to move the `Recommendations for you block`:
 
 ```xml
 <body>
-     <move element="nosto.page.home1" destination="header.container" as="new_alias" before="-" after="-"/>
+     <move element="nosto.page.home1" destination="header.container" as="new_alias"/>
 </body
 ```
-
+You can also use the attributes `after="-"` and `before="-"` to define exactly after or before which element you will put the new one. The dash `-` means all elements.
 - The tag above will move the `nosto.page.home1` block to the very top of the page.
-- Set the destination container in the `destination` element
-- Set the new alias in the `as` element
+- Set the destination container in the `destination` tag attribute
+- Set the new alias in the `as` attribute
 - You can also set the order using the `before` and after `elements` to move inside the same container
 - Additionally, you can find the Nosto block names in the xml files under the `%magento_installation_path%/vendor/nosto/module-nostotagging/view/frontend/layout` directory
 
