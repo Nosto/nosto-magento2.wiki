@@ -83,8 +83,8 @@ ComponentRegistrar::register(
     ],
     "minimum-stability": "dev",
     "require": {
-        "php": ">=5.5.0",
-        "nosto/magento2-extension": ">=0.1.0"
+        "php": ">=5.6.0",
+        "nosto/module-nostotagging": "@stable"
     },
     "autoload": {
         "psr-4": {
