@@ -7,3 +7,8 @@ Please follow the following steps:
 3. Change nosto indexer mode to Update by schedule. All indexers and their mode (including Nosto indexer) can be found from store admin “System” > “Index management”.  https://user-images.githubusercontent.com/15191701/29363535-0f27b212-8299-11e7-9f31-ff9b5dd9a922.png
 
 That improves the order confirmation performance and backend operation performance.  But please make sure the magento cron job is running properly, otherwise nosto product information will not be updated to nosto in time.
+
+
+## How do I remove the `___store` parameter from the URLs?
+
+In order to remove the `___store` parameter, you will need to enable clean-urls in the advanced configuration. Please see the [URL configuration](https://github.com/Nosto/nosto-magento2/wiki/Configuring#url-configuration) section in our configuration guide.
