@@ -11,4 +11,4 @@ That improves the order confirmation performance and backend operation performan
 
 ## How do I remove the `___store` parameter from the URLs?
 
-In order to remove the `___store` parameter, you will need to enable clean-urls in the advanced configuration. Please see the [URL configuration](https://github.com/Nosto/nosto-magento2/wiki/Configuring#url-configuration) section in our configuration guide.
+In order to remove the `___store` parameter, you will need to enable clean-urls in the advanced configuration. Please see the [URL Options](https://github.com/Nosto/nosto-magento2/wiki/Configuring#url-options) section in our configuration guide.
