@@ -1,5 +1,11 @@
 The extension can be configured by navigating to Stores > Configuration > Services > Nosto.
 
+## URL Options
+
+This option removes the trailing ___store parameter from the product URLs. If you have only a single-store view or would like to enable clean URLs, this can be toggled on.
+
+![](https://user-images.githubusercontent.com/327432/36792597-a1591262-1ca3-11e8-812a-6a5dcdf096b3.png)
+
 ## Image Options
 
 This option determines which of the Magento image types is to be used for the product images in Nosto. By default, it is the "Base Image".
