@@ -2,6 +2,7 @@
 * [Getting Started](Getting-Started)
 * [Configuring](Configuring)
 * Guides
+  * [Migrating to Magento2](Migrating-to-Magento2)
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Create a Storefront Child Theme](https://github.com/Nosto/nosto-magento2/wiki/Create-a-storefront-child-theme)
   * [Extending Nosto's Module](https://github.com/Nosto/nosto-magento2/wiki/Extending-Nosto's-Module)
