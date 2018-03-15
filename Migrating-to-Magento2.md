@@ -1,4 +1,4 @@
-If you are in the process of migrating to Magento2, there are few things to be kept in mind.
+If you are in the process of migrating to Magento2, there are few things to be kept in mind. Follow the installation guide for instructions on setting up Nosto for Magento2.
 
 ### Setting up the account
 
