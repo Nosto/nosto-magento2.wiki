@@ -6,6 +6,11 @@ In most cases, you may reuse your existing Nosto account but if your account id 
 
 > **Note:** You must remember to change your domain name in the Nosto backend to point to the new site.
 
+## Product URLs
+Product URLs should stay the same in Magento 2 after the migration if possible. If you cannot prevent product URLs from changing you should apply _Moved permanenetly (301)_ http header for the old product URLs and redirect visitors to the new product URL.
+
+> **Note:** Handling the product URLs correctly is not crucial only for Nosto but for SEO point of view as well.
+
 ### Synchronising the Product Catalog
 
 If you are reusing an existing account, request our support personnel to initiate a full reindex of your product catalog. This process will eliminate all dead links. If the product URLs have changed due to the migration, Nosto will automatically detect new products and update its catalog.
@@ -14,4 +19,4 @@ If you are reusing an existing account, request our support personnel to initiat
 
 Any old orders tracked by Nosto will remain as-is any new orders will be handled automatically. This requires no action from you. 
 
-> **Note:** Some orders in Nosto may be prefixed with `M2` to prevent collisions with historical orders.
+> **Note:** Make sure to use at least version 2.7.0 of Nosto's Magento 2 extension. This version prefixes the order numbers to avoid order number collision with previous platform.
