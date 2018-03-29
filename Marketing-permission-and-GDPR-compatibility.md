@@ -1,5 +1,3 @@
-# Marketing permission and GDPR compatibility
-
 ![2.8.0](https://img.shields.io/badge/nosto-2.8.0-green.svg)
 
 As of version [2.8.0](https://github.com/Nosto/nosto-magento2/releases/tag/2.8.0) Nosto's Magento 2 extension will be automatically adding `marketing_permission` field to the customer tagging and to the buyer ("customer") object in order confirmation. The marketing permission field tells Nosto whether the customer has given [GDPR](https://www.eugdpr.org/) compliant consent of receiving marketing via email or not.
