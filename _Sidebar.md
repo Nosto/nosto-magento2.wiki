@@ -19,6 +19,7 @@
   * [Restore Cart Link](Restore-Cart-Link)
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
+  * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility) 
 * Integrations
   * Using Yotpo (Undocumented)
   * Using Klarna (Undocumented)
