@@ -10,6 +10,7 @@
   * [Overriding Product Data](Overriding-Product-Data)
   * [Developing & Contributing](Developing)
   * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
+  * [How To Disable Indexing For Certain Products](How-To-Disable-Indexing-For-Certain-Products)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
