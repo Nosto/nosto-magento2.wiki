@@ -20,6 +20,8 @@ The customer's active currency is denoted by some embedded semantic markup on al
 
 As of version 2.10.0 you can disable multi currency from the Nosto extension's settings (Stores > Configuration > Services > Nosto).
 
+![fullscreen_23_04_18_13_44](https://user-images.githubusercontent.com/15191701/39122156-9af96024-46fc-11e8-9109-00e0e262c776.png)
+
 ## Updating Exchange Rates
 
 While the extension has fallback mechanisms to update the exchange rates, you must have cron configured. The extension has a built-in cron handler that updates the exchange rates every hour. This interval is fixed and cannot be altered.
