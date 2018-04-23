@@ -11,6 +11,7 @@
   * [Developing & Contributing](Developing)
   * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
   * [How To Disable Indexing For Certain Products](How-To-Disable-Indexing-For-Certain-Products)
+  * [Using Customized Product Pricing](Using-customized-product-pricing)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
