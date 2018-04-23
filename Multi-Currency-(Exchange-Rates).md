@@ -25,3 +25,7 @@ As of version 2.10.0 you can disable multi currency from the Nosto extension's s
 ## Updating Exchange Rates
 
 While the extension has fallback mechanisms to update the exchange rates, you must have cron configured. The extension has a built-in cron handler that updates the exchange rates every hour. This interval is fixed and cannot be altered.
+
+## Using customized pricing
+
+See article [Using customized product pricing](https://github.com/Nosto/nosto-magento2/wiki/Using-customized-product-pricing)
