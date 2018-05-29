@@ -4,7 +4,7 @@ As of version [2.8.0](https://github.com/Nosto/nosto-magento2/releases/tag/2.8.0
 
 By default Nosto's Magento 2 extension uses Magento's newsletter subscription as a source of information for populating this field. In other words if a customer is also a newsletter subscriber `marketing_permission` field will be set to `true` and Nosto considers that the customer has given GDPR compliant marketing permission consent. If a customer is not a newsletter subscriber `marketing_permission` field will be set to `false` and Nosto considers that the customer has not given GDPR compliant marketing permission.
 
-**Please note if you are using Magento < 2.10.0 the marketing permission info is not sent to Nosto in real time when user updates the newsletter subscription field. This is due to a Magento bug that was fixed in 2.10.0.**   
+**Please note if you are using Magento < 2.1.10 the marketing permission info is not sent to Nosto in real time when user updates the newsletter subscription field. This is due to a Magento bug that was fixed in 2.1.10.**   
 
 <img width="758" alt="create_new_customer_account" src="https://user-images.githubusercontent.com/15191701/38088088-49ef30fc-3363-11e8-9287-d5b4911e23b0.png">
 
