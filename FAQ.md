@@ -1,5 +1,13 @@
-## How do I enable multi-currency?
-Nosto extension will automatically detect if your Magento 2 setup uses multiple currencies. Exchange rates will be automatically synchronized to Nosto over API and the variation tagging will automatically use the visitor's active currency. There's no need to change any settings in Magento 2 or in Nosto extension to enable multi-currency in Nosto recommendations.
+## How does Nosto treat tax settings?
+
+As of version 2.10.3 Nosto extension tags the products according to the store's Price Display Settings (see screenshot) below.
+![configuration___settings___stores___magento_admin](https://user-images.githubusercontent.com/15191701/40839884-0825538c-65ad-11e8-9e77-14445b42b877.png)
+
+If the value of this setting is "Including Tax" Nosto will use the prices with taxes. If the value is "Excluding Tax" or "Including and Excluding Tax" Nosto will use prices without taxes.
+
+## How do I enable or disable multi-currency?
+See article about [Multi Currency (Exchange Rates)](https://github.com/Nosto/nosto-magento2/wiki/Multi-Currency-(Exchange-Rates))
+
 ## How to improve order confirmation performance?
 Please follow the following steps:
 1. Update to latest nosto version: https://github.com/Nosto/nosto-magento2/releases
