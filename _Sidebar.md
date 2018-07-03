@@ -8,6 +8,7 @@
   * [Extending Nosto's Module](https://github.com/Nosto/nosto-magento2/wiki/Extending-Nosto's-Module)
   * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
   * [Overriding Product Data](Overriding-Product-Data)
+  * [How to Resize Images](https://github.com/Nosto/nosto-magento2/wiki/How-to-Resize-Images)
   * [Developing & Contributing](Developing)
   * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
   * [How To Disable Indexing For Certain Products](How-To-Disable-Indexing-For-Certain-Products)
