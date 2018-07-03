@@ -131,11 +131,10 @@ class Load implements ObserverInterface
 
         // If you have a custom attribute (string value) stored in the Magento
         // product model, it can be added to a tag field like this:
-        $product->addTag3(
-            $magentoProduct
-                ->getCustomAttribute('my_custom_attribute')
-                ->getValue()
-        );
+        $myAttribute = $magentoProduct->getCustomAttribute('my_custom_attribute');
+        if($myAttribute) {
+            $product->addTag3($myAttribute->getValue());
+        }
     }
 }
 
