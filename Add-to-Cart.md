@@ -12,6 +12,24 @@ The first argument is the id of variation, and the second one being the element 
 Nosto.addProductToCart('124', this);
 ```
 
+As of version `2.11.0` you can also pass the quantity as a parameter.
+
+```javascript
+Nosto.addProductToCart('124', this, 2);
+```
+
+It is also possible to add multiple products directly to cart, just use an array of objects containing the `productId` and the `skuId`.<br>
+The product id is the parent product that holds the variations, and the SKU is the variation itself.
+The parent id is needed in order to recognise which product was add and improve the recommendations.<br>
+**Note** that if you use a configurable product as SKU ID, will simply not be added to the cart, since you need to select the options.
+```javascript
+Nosto.addMultipleProductsToCart([
+        {'productId' : '123', 'skuId' : '123'},
+        {'productId' : '124', 'skuId' : '124'},
+        {'productId' : '111', 'skuId' : '222'}
+    ], this);
+```
+
 A common way to implement the functionality of adding variation directly to cart is to implement drop down of available variations for recommended products. The selected variation id is then picked up from the drop down and passed to the `Nosto.addSkuToCart` method. An example implementation can be found below.
 
 ```html
