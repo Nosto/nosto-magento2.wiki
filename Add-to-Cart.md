@@ -20,7 +20,7 @@ Nosto.addProductToCart('124', this, 2);
 
 It is also possible to add multiple products directly to cart, just use an array of objects containing the `productId` and the `skuId`.<br>
 The product id is the parent product that holds the variations, and the SKU is the variation itself.
-The parent id is needed in order to recognise which product was add and improve the recommendations.<br>
+The parent id is needed in order to recognise which product was added and improve the recommendations.<br>
 **Note** that if you use a configurable product as SKU ID, will simply not be added to the cart, since you need to select the options.
 ```javascript
 Nosto.addMultipleProductsToCart([
