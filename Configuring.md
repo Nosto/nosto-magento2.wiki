@@ -4,13 +4,17 @@ The extension can be configured by navigating to Stores > Configuration > Servic
 
 This option determines which of the Magento image types is to be used for the product images in Nosto. By default, it is the "Base Image".
 
-![screen shot 2017-11-02 at 16 30 48](https://user-images.githubusercontent.com/327432/32331319-3ba56b2e-bfeb-11e7-8278-f846d4372c72.png)
+![image](https://user-images.githubusercontent.com/2778820/44143465-6f28b780-a08c-11e8-983f-a530a50e08a7.png)
 
 This panel has tree image version to choose from:
 
 * **Base Image**: The base image is the image version used as the main image on the product detail page.
 * **Small Image**: The small image is the image version used as in the product listings such as category pages and search results.
 * **Thumbnail**: The thumbnail is the image version used as the small image in shopping carts such the cart page or sidebar cart implementations
+
+##### Remove `/pub/` from product images URLs
+	
+Set this to yes if you have configured the docroot to point to "pub/" directory.
 
 ## URL Options
 
