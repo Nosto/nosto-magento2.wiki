@@ -1,6 +1,12 @@
 * [Installing](Installing)
 * [Getting Started](Getting-Started)
 * [Configuring](Configuring)
+* * [Image Options](Configuring#image-options)
+* * [Url Options](Configuring#url-options)
+* * [Other Options](Configuring#other-options)
+* * [Feature Flags](Configuring#feature-flags)
+* * [Attributes To Tags](Configuring#attributes-to-tags)
+* * [Currency Setup](Configuring#currency-setup)
 * Guides
   * [Migrating to Magento2](Migrating-to-Magento2)
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
