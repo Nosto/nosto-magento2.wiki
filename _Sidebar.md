@@ -6,7 +6,7 @@
   * [Url Options](Configuring#url-options)
   * [Other Options](Configuring#other-options)
   * [Feature Flags](Configuring#feature-flags)
-     * [Custom Fields](Configuring##enable-custom-fields)
+     * [Custom Fields](Configuring#enable-custom-fields)
   * [Attributes To Tags](Configuring#attributes-to-tags)
   * [Currency Setup](Configuring#currency-setup)
 * Guides
