@@ -35,6 +35,11 @@ The feature-flags section can be used to toggle on/off different features. Certa
 
 ![screen shot 2018-04-11 at 16 13 13](https://user-images.githubusercontent.com/2778820/38618795-4c7950d8-3da3-11e8-999b-c65fdcc348c8.png)
 
+#### Enable custom fields
+![image](https://user-images.githubusercontent.com/2778820/44519745-9bafc500-a6d6-11e8-91a0-5726b3601280.png)
+
+This option comes enabled by default. In case the merchant wants to completely hide, including from the page source code, he can disable using this feature flag.
+
 ## Attributes To Tags
 
 The `attributes to tags` section can be used to add certain product attributes into the tags field of the product tagging. Doing so, will allow those properties to be used when building a recommendation template. <br>
