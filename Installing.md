@@ -10,13 +10,13 @@ Currently the only way of installing the extension is via [Composer](https://get
 
 After the packages are installed you still need to enable the module by running following commands inside Magento's installation base directory. Before running the bin/magento command make sure the file is executable. 
 
-```php bin/magento module:enable --clear-static-content Nosto_Tagging```
+```bin/magento module:enable --clear-static-content Nosto_Tagging```
 
-```php bin/magento setup:upgrade```
+```bin/magento setup:upgrade```
 
-```php bin/magento cache:clean```
+```bin/magento cache:clean```
 
-```php bin/magento setup:di:compile```
+```bin/magento setup:di:compile```
 
 You might need to change file permissions or ownership of the generated files after the installation.
 
