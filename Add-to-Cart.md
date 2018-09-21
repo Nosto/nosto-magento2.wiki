@@ -18,7 +18,7 @@ As of version `2.11.0` you can also pass the quantity as a parameter.
 Nosto.addProductToCart('124', this, 2);
 ```
 
-### Add Multiple Products
+### Adding Multiple Products
 
 It is also possible to add multiple products to the cart by using an array of objects containing the `productId` and the `skuId`.
 
