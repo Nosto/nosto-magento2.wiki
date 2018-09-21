@@ -1,6 +1,6 @@
 Nosto supports a quick-buy function straight from within its recommendations. This feature will be referred to as the add-to-cart feature henceforth. As of version 2.0.0, it's possible to add variations (configurable products) directly to cart from recommendations.
 
-![2.0.0-RC1](https://img.shields.io/badge/nosto-2.11.0-green.svg)
+![2.0.0-RC1](https://img.shields.io/badge/nosto-2.0.0-green.svg)
 
 > **Note:** The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts.
 
@@ -19,6 +19,8 @@ Nosto.addProductToCart('124', this, 2);
 ```
 
 ### Adding Multiple Products
+
+![2.12.0](https://img.shields.io/badge/nosto-2.12.0-red.svg)
 
 It is also possible to add multiple products to the cart by using an array of objects containing the `productId` and the `skuId`.
 
