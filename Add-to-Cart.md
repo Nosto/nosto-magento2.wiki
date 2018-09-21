@@ -36,6 +36,8 @@ Nosto.addMultipleProductsToCart([
     ], this);
 ```
 
+## Use Cases
+
 A common way to implement the functionality of adding variation directly to cart is to implement drop down of available variations for recommended products. The selected variation id is then picked up from the drop down and passed to the `Nosto.addSkuToCart` method. An example implementation can be found below.
 
 ```html
