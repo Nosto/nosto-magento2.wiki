@@ -18,10 +18,16 @@ As of version `2.11.0` you can also pass the quantity as a parameter.
 Nosto.addProductToCart('124', this, 2);
 ```
 
-It is also possible to add multiple products directly to cart, just use an array of objects containing the `productId` and the `skuId`.<br>
+### Add Multiple Products
+
+It is also possible to add multiple products to the cart by using an array of objects containing the `productId` and the `skuId`.
+
 The product id is the parent product that holds the variations, and the SKU is the variation itself.
-The parent id is needed in order to recognise which product was added and improve the recommendations.<br>
+
+The parent id is needed in order to recognize which product was added and improve the recommendations.
+
 **Note** that if you use a configurable product as SKU ID, will simply not be added to the cart, since you need to select the options.
+
 ```javascript
 Nosto.addMultipleProductsToCart([
         {'productId' : '123', 'skuId' : '123'},
