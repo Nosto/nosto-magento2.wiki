@@ -12,7 +12,7 @@ The first argument is the id of variation, and the second one being the element 
 Nosto.addProductToCart('124', this);
 ```
 
-As of version `2.11.0` you can also pass the quantity as a parameter.
+As of version `2.12.0` you can also pass the quantity as a parameter.
 
 ```javascript
 Nosto.addProductToCart('124', this, 2);
