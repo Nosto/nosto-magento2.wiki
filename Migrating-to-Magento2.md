@@ -2,7 +2,7 @@ If you are in the process of migrating to Magento2, there are few things to be k
 
 ### Setting up the account
 
-In most cases, you may reuse your existing Nosto account but if your account id is prefixed with a platform such as `prestashop-`, `shopify-`, `shopware-`, you will need to create a new account.
+In some cases, you may reuse your existing Nosto account but if your account id is prefixed with a platform such as `prestashop-`, `shopify-`, `shopware-`, you will need to create a new account. Also, if you are migrating from Magento 1 to Magento 2 we strongly recommend creating a new Nosto account. Otherwise there's a good chance that the product identifiers are mixed and Nosto would recommend weird products based on the old product identifiers.   
 
 > **Note:** You must remember to change your domain name in the Nosto backend to point to the new site.
 
