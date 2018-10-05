@@ -49,6 +49,7 @@ bin/magento nosto:account:connect \
 --products_token=PRODUCTS_TOKEN \
 --settings_token=SETTINGS_TOKEN \
 --rates_token=RATES_TOKEN \
+--apps_token=APPS_TOKEN \
 --scope-code=STORE_VIEW_SCOPE_CODE --no-interaction
 ```
 ![image](https://user-images.githubusercontent.com/2778820/44573107-741c3380-a78e-11e8-909f-19620a62bf51.png)
