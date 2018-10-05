@@ -53,3 +53,10 @@ After which you will be able to run Phan: <br>
 ### Running PHP Code Sniffer Locally
 You can check the style by running the following command on your Nosto installation root:<br>
 `./vendor/bin/phpcs --standard=ruleset.xml --report=checkstyle `
+
+
+## Symlinking Extension Directory
+If you need to test the extension against multiple installations and versions of Magento, the best way to do it is to clone the extension repository in a folder outside Magento installation and symlink this copy to `$Magento%/vendor/nosto/module-nostotagging` directory.
+You can do so by running the following command:
+
+`ln -s path/to/extensions/repository path/to/magento/vendor/nosto/module-nostotagging`
