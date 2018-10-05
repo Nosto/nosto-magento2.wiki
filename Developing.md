@@ -1,13 +1,55 @@
+## Minimum PHP Version
+Nosto extension supports Magento >= 2.2, which requires at least PHP `7.0.13` to run.
 
-In order to get Phan up and running, you'll need to install some required PHP 7.0 modules. If you're on a Mac, the simplest way is to install them using Homebrew.
-
+## Required PHP 7 extensions
+Magento 2 requires the following extensions to run:
 ```
-brew tap homebrew/homebrew-php
-brew install php70-ast
-brew install php70-pcntl
+	curl
+	dom 
+	gd 
+	hash
+	iconv
+	mcrypt
+	pcre 
+	pdo 
+	pdo_mysql 
+	simplexml
+	curl
+	gd
+	intl
+	mbstring
+	mcrypt
+	hash
+	openssl
+	soap
+	xml
+	xsl
+	zip 
 ```
+To run the dev scripts from Nosto you are required to install the following PHP extensions
+```
+	ast
+	pcntl
+```
+In order to install the `ast` extension using PECL, run `pecl install ast` and the ast.so extension will be added to load in you php.ini configuration file. <br>
+The `pcntl` comes by default if you install PHP via Homebrew. If you compiled PHP yourself, you need to recompile the sources with the `--enable-pcntl` flag and load the extension in the php.ini file. <br>
 
-Once installed, simply reference the `ast.so` and `pcntl.so` shared libraries in your `php.ini`.
+#### Checking Extensions
+You can easily check that all required extensions are installed piping this script to you local PHP binary
+```
+curl https://gist.githubusercontent.com/supercid/fbf020ed8bdb15f5f72fd45a820703c3/raw/5defa0554f45fe14b085dc9e461e6c684e716ed4/nosto-check-m2-extensions.php | php
+```
+## Local Code Quality Check
+In order to maintain code quality we use PHPCS and PHAN to analyse the extension code. If your code does not follow the custom rules described in the `ruleset.xml` file (Mostly PSR-2), the CI will reject your code and you will not be able to merge until the violations are fixed. <br>
+We recommend to run the checks, both PHAN and PHPCS, before pushing and opening a pull-request.
 
-## indexer
-After updating the MView.xml, you have to switch from "Update on save" to "Update by schedule" once to create the database triggers.
+### Running Phan Locally
+Install the dev dependencies by running `composer install` on Nosto root directory:
+<br>`%Magento2Root%/vendor/nosto/module-nostotagging` <br>
+
+After which you will be able to run Phan: <br>
+`./vendor/bin/phan --config-file=phan.php --output-mode=checkstyle `
+
+### Running PHP Code Sniffer Locally
+You can check the style by running the following command on your Nosto installation root:<br>
+`./vendor/bin/phpcs --standard=ruleset.xml --report=checkstyle `
