@@ -26,7 +26,7 @@
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
   * [Indexer](Indexer)
-  * Customer Group Pricing (Unsupported)
+  * [Customer Group Pricing](Customer-Group-Pricing)
   * [Supplier Cost & Inventory Level](Supplier-Cost-&-Inventory-Level)
   * [Restore Cart Link](Restore-Cart-Link)
   * [Ratings & Reviews](Ratings-&-Reviews)
