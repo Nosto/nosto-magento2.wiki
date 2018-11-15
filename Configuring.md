@@ -12,7 +12,8 @@ This panel has tree image version to choose from:
 * **Small Image**: The small image is the image version used as in the product listings such as category pages and search results.
 * **Thumbnail**: The thumbnail is the image version used as the small image in shopping carts such the cart page or sidebar cart implementations
 
-##### Remove `/pub/` from product images URLs
+##### Remove `/pub/` from product images URLs ![2.11.0](https://img.shields.io/badge/nosto-2.11.0-green.svg)
+
 	
 Set this to yes if you have configured the docroot to point to "pub/" directory.
 
