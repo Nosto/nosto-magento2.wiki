@@ -20,4 +20,4 @@ _Note: the **Use Yotpo** option is only visible once Yotpo's extension for Magen
 
 Once you've enabled the rating and reviews metadata, you should be able to see the new product metadata collected by Nosto.
 
-<img width="1440" alt="Verifying Rating & Review Tagging" src="https://user-images.githubusercontent.com/44775916/48712439-6ef84480-ec16-11e8-90c5-4a9730d1a504.png">
+<img width="1440" alt="Verifying Rating & Review Tagging" src="https://user-images.githubusercontent.com/44775916/48712817-65231100-ec17-11e8-91f4-ce53681c8d78.png">
