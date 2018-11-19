@@ -33,7 +33,7 @@
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
   * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility) 
 * Integrations
-  * Using Yotpo (Undocumented)
+  * [Using Yotpo](Using-Yotpo)
   * Using Klarna (Undocumented)
 * [FAQ](FAQ)
   * [How does Nosto treat tax settings?](FAQ#how-does-nosto-treat-tax-settings)
