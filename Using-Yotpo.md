@@ -1,4 +1,4 @@
-Nosto for Magento supports ratings and reviews powered by Yotpo. In order to begin leveraging Yotpo ratings and reviews in Nosto, you'll need to install [Yotpo's extension for Magento 2](https://github.com/YotpoLtd/magento2-plugin).
+Nosto for Magento supports ratings and reviews powered by Yotpo. In order to begin leveraging Yotpo ratings and reviews in Nosto, you'll need to install [Yotpo's extension for Magento 2](https://github.com/YotpoLtd/magento2-plugin) (version 2.4).
 
 ![2.15.0-beta](https://img.shields.io/badge/nosto-2.15.0-red.svg)
 
@@ -21,3 +21,7 @@ _Note: the **Use Yotpo** option is only visible once Yotpo's extension for Magen
 Once you've enabled the rating and reviews metadata, you should be able to see the new product metadata collected by Nosto.
 
 <img width="1440" alt="Verifying Rating & Review Tagging" src="https://user-images.githubusercontent.com/44775916/48712817-65231100-ec17-11e8-91f4-ce53681c8d78.png">
+
+## Cache
+
+Yoptpo reviews and ratings are cached for 24 hours.
