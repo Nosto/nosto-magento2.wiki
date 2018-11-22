@@ -24,4 +24,4 @@ Once you've enabled the rating and reviews metadata, you should be able to see t
 
 ## Cache
 
-Yoptpo reviews and ratings are cached for 24 hours.
+Yoptpo [reviews and ratings](https://marketplace.magento.com/yotpo-module-yotpo.html#bazaarvoice.reviews.tab) are cached for 24 hours.
