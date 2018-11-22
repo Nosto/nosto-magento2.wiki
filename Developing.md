@@ -85,6 +85,7 @@ Run the command.
 
 For example:: 
 
-`bin/magento setup:perf:generate-fixtures <magento-2-installation>/setup/performancetoolkit/profiles/ce/small.xml`
+`bin/magento setup:perf:generate-fixtures 
+ <magento-2-installation>/setup/performancetoolkit/profiles/ce/small.xml`
 
 For more detailed setup you can follow the Magento 2 [documentation](https://devdocs.magento.com/guides/v2.2/config-guide/cli/config-cli-subcommands-perf-data.html). 
