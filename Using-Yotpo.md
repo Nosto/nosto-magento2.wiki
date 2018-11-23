@@ -1,6 +1,6 @@
 Nosto for Magento supports ratings and reviews powered by [Yotpo](https://marketplace.magento.com/yotpo-module-yotpo.html). In order to begin leveraging Yotpo ratings and reviews in Nosto, you'll need to install [Yotpo's extension for Magento 2](https://github.com/YotpoLtd/magento2-plugin) (version 2.4).
 
-![2.15.0-beta](https://img.shields.io/badge/nosto-2.15.0-red.svg)
+![2.15.1-beta](https://img.shields.io/badge/nosto-2.15.0-red.svg)
 
 ![](https://www.yotpo.com/wp-content/uploads/2017/01/nosto_Integration_logos.png)
 
