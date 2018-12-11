@@ -21,7 +21,6 @@
     * [Overriding Customer Data](Overriding-Customer-Data)
   * [Console Commands](Console-Commands)
   * [Create a Storefront Child Theme](https://github.com/Nosto/nosto-magento2/wiki/Create-a-storefront-child-theme)
-  * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
@@ -31,7 +30,8 @@
   * [Restore Cart Link](Restore-Cart-Link)
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
-  * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility) 
+  * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
+  * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
 * Integrations
   * [Using Yotpo](Using-Yotpo)
   * Using Klarna (Undocumented)
