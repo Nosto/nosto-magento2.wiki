@@ -2,6 +2,7 @@ In order to resize images to a desired width/height, you can use a built in Mage
 
 1 - Make sure you have already overridden the product data, you can check the [instructions here](Overriding-Product-Data). <br>
 2 - In the overridden product model file `app/code/My/Nosto/Observer/Product/Load.php` define the height and width you want. In case you want a square image, only the first parameter is required.
+
 ```php
 <?php
 
@@ -52,11 +53,4 @@ class Load implements ObserverInterface
         $product->setImageUrl($resizedImageUrl);
     }
 }
-
-
 ```
-
-3 - Run the following commands to update the generated code in Magento's end <br>
-`bin/magento module:enable --clear-static-content My_Nosto`
-
-`bin/magento setup:upgrade`
