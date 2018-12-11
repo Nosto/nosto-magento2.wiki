@@ -12,6 +12,9 @@
 * Guides
   * [Migrating to Magento2](Migrating-to-Magento2)
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
+  * [Overriding or Extending Functionalities](Overriding-or-extending-functionalities)
+    * [Overriding Product Data](Overriding-Product-Data)
+    * [Overriding Customer Data](Overriding-Customer-Data)
   * [Console Commands](Console-Commands)
   * [Create a Storefront Child Theme](https://github.com/Nosto/nosto-magento2/wiki/Create-a-storefront-child-theme)
   * [Extending Nosto's Module](https://github.com/Nosto/nosto-magento2/wiki/Extending-Nosto's-Module)
