@@ -19,7 +19,6 @@
   * [Create a Storefront Child Theme](https://github.com/Nosto/nosto-magento2/wiki/Create-a-storefront-child-theme)
   * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
   * [How to Resize Images](https://github.com/Nosto/nosto-magento2/wiki/How-to-Resize-Images)
-  * [Developing & Contributing](Developing)
   * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
   * [How To Disable Indexing For Certain Products](How-To-Disable-Indexing-For-Certain-Products)
   * [Using Customized Product Pricing](Using-customized-product-pricing)
@@ -42,3 +41,4 @@
   * [How to improve order confirmation performance?](FAQ#how-to-improve-order-confirmation-performance)
   * [How do I remove the ___store parameter from the URLs?](FAQ#how-do-i-remove-the-___store-parameter-from-the-urls)
   * [Why is incomplete / cancelled order attributed to Nosto](FAQ#why-is-incomplete--cancelled-order-attributed-to-nosto)
+* [Developing & Contributing](Developing)
