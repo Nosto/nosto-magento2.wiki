@@ -8,15 +8,16 @@ Currently the only way of installing the extension is via [Composer](https://get
 
 ```composer require --no-update nosto/module-nostotagging:"@stable" && composer update --no-dev```
 
-After the packages are installed you still need to enable the module by running following commands inside Magento's installation base directory. Before running the bin/magento command make sure the file is executable. 
+After the packages are installed you still need to enable the module by running following commands inside Magento's installation base directory. 
 
-```bin/magento module:enable --clear-static-content Nosto_Tagging```
+**Note:** Before running the `bin/magento` command make sure the file is executable. 
 
-```bin/magento setup:upgrade```
-
-```bin/magento cache:clean```
-
-```bin/magento setup:di:compile```
+```shell
+bin/magento module:enable --clear-static-content Nosto_Tagging
+bin/magento setup:upgrade
+bin/magento cache:clean
+bin/magento setup:di:compile
+```
 
 You might need to change file permissions or ownership of the generated files after the installation.
 
