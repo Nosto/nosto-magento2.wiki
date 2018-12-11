@@ -2,13 +2,6 @@
 * [Getting Started](Getting-Started)
   * [Creating an Account](Getting-Started#creating-an-account)
 * [Configuring](Configuring)
-  * [Image Options](Configuring#image-options)
-  * [Url Options](Configuring#url-options)
-  * [Other Options](Configuring#other-options)
-  * [Feature Flags](Configuring#feature-flags)
-     * [Custom Fields](Configuring#enable-custom-fields)
-  * [Attributes To Tags](Configuring#attributes-to-tags)
-  * [Currency Setup](Configuring#currency-setup)
 * Guides
   * [Migrating to Magento2](Migrating-to-Magento2)
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
