@@ -17,10 +17,10 @@
     * [Overriding Product Data](Overriding-Product-Data)
       * [How To Disable Indexing For Certain Products](How-To-Disable-Indexing-For-Certain-Products)
       * [Using Customized Product Pricing](Using-customized-product-pricing)
+      * [How to Resize Images](https://github.com/Nosto/nosto-magento2/wiki/How-to-Resize-Images)
     * [Overriding Customer Data](Overriding-Customer-Data)
   * [Console Commands](Console-Commands)
   * [Create a Storefront Child Theme](https://github.com/Nosto/nosto-magento2/wiki/Create-a-storefront-child-theme)
-  * [How to Resize Images](https://github.com/Nosto/nosto-magento2/wiki/How-to-Resize-Images)
   * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
