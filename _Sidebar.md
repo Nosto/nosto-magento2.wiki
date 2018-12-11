@@ -1,6 +1,5 @@
 * [Installing](Installing)
 * [Getting Started](Getting-Started)
-  * [Creating an Account](Getting-Started#creating-an-account)
 * [Configuring](Configuring)
 * Guides
   * [Migrating to Magento2](Migrating-to-Magento2)
