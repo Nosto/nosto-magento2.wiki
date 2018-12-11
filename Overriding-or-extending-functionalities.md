@@ -57,7 +57,9 @@ ComponentRegistrar::register(
     }
 }
 ```
+
 You now should have this directory structure:
+
 ```bash
 app
 ├── code
@@ -69,21 +71,33 @@ app
 │           ├── registration.php
 ```
 
-## Enabling the module
+## Enabling the plugin
 
-Once the modules files are in place you must enable the module. Depending on file permissions you might need to run these commands with sudo.  
+Before the module begins to work, you will need to explicitly enable the module by running a series of commands.
 
-```bin/magento module:enable --clear-static-content My_Nosto```
+```shell
+bin/magento module:enable --clear-static-content My_Nosto
+bin/magento setup:upgrade
+```
 
-```bin/magento setup:upgrade```
+## Disabling the plugin
 
-## Disabling the module
+In order to disable the module without removing the code, you will need to run a series of commands. 
 
-If you wish to disable the module there's no need to remove the module files. Simply run the following commands.
+```shell
+bin/magento module:disable --clear-static-content My_Nosto
+bin/magento setup:upgrade
+```
 
-```bin/magento module:disable --clear-static-content My_Nosto```
+The changes you make will be taken into use instantly both in the shop.
 
-```bin/magento setup:upgrade```
+## Verifying
+
+Once you have overridden the associated model and customised whatever fields you may need, you should verify that it, in fact, working as expected.
+
+A simple way to verify that the changes are working would be to log in as a customer and view any page with the Nosto debug-mode enabled. The debug mode can be enabled by adding the query parameter `nostodebug=true` to the end of any URL. This will cause a helpful debug toolbar to appear where you can view the tagged data on the page. For more information on the debug-toolbar, please refer to this guide titled [Nosto Debug Toolbar](https://support.nosto.com/get-started/nosto-debug-toolbar/) in our Support Center.
+
+**NOTE:** Please note that in order to verify the changes using the debug-toolbar, you must have a Nosto account for the given store.
 
 ## Using the module in production environment
 
