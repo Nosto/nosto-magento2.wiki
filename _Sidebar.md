@@ -12,6 +12,7 @@
 * Guides
   * [Migrating to Magento2](Migrating-to-Magento2)
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
+  * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
   * [Overriding or Extending Functionalities](Overriding-or-extending-functionalities)
     * [Overriding Product Data](Overriding-Product-Data)
       * [How To Disable Indexing For Certain Products](How-To-Disable-Indexing-For-Certain-Products)
@@ -19,7 +20,6 @@
     * [Overriding Customer Data](Overriding-Customer-Data)
   * [Console Commands](Console-Commands)
   * [Create a Storefront Child Theme](https://github.com/Nosto/nosto-magento2/wiki/Create-a-storefront-child-theme)
-  * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
   * [How to Resize Images](https://github.com/Nosto/nosto-magento2/wiki/How-to-Resize-Images)
   * [Content Staging & Special Prices](Content-Staging-&-Special-Prices)
 * Features
