@@ -1,14 +1,8 @@
 In order to extend Nosto, we can create a new Magento 2 module that will override the `vendor` files.
 
 ## Directory Structure
-Start by creating the following directory structure:
-```bash
-app
-├── code
-│   └── My
-│       └── Nosto
-│           └── etc
-```
+
+Creating an override requires a few files to be created. Follow the guide below and simply copy-paste the content into the specified locations. This will form the scaffold of your new override.
 
 ##### 1. The module config `app/code/My/Nosto/etc/module.xml`
 
