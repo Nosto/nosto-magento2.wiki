@@ -13,7 +13,6 @@
       * [Resizing Images](Resizing-Images)
     * [Overriding Customer Data](Overriding-Customer-Data)
   * [Console Commands](Console-Commands)
-  * [Create a Storefront Child Theme](https://github.com/Nosto/nosto-magento2/wiki/Create-a-storefront-child-theme)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
