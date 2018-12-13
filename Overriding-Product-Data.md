@@ -1,4 +1,4 @@
-In order to modify the product data that is sent to Nosto you must create a small Magento 2 module. Start by following the steps described in the wiki page [Extending Nosto's Module](https://github.com/Nosto/nosto-magento2/wiki/Extending-Nosto's-Module). <br>
+In order to modify the product data that is sent to Nosto you must create a small Magento 2 module. Start by following the steps described in the wiki page [Extending Nosto's Module](Extending-Nosto's-Module). <br>
 By creating a M2 module you can override the product model in a way that the modifications take place in API calls, exports and in the tagging.
 
 ## Required files and configurations

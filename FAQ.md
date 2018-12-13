@@ -6,7 +6,7 @@ As of version 2.10.3 Nosto extension tags the products according to the store's 
 If the value of this setting is "Including Tax" Nosto will use the prices with taxes. If the value is "Excluding Tax" or "Including and Excluding Tax" Nosto will use prices without taxes.
 
 ## How do I enable or disable multi-currency?
-See article about [Multi Currency (Exchange Rates)](https://github.com/Nosto/nosto-magento2/wiki/Multi-Currency-(Exchange-Rates))
+See article about [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
 
 ## How to improve order confirmation performance?
 Please follow the following steps:
@@ -19,7 +19,7 @@ That improves the order confirmation performance and backend operation performan
 
 ## How do I remove the `___store` parameter from the URLs?
 
-In order to remove the `___store` parameter, you will need to enable clean-urls in the advanced configuration. Please see the [URL Options](https://github.com/Nosto/nosto-magento2/wiki/Configuring#url-options) section in our configuration guide.
+In order to remove the `___store` parameter, you will need to enable clean-urls in the advanced configuration. Please see the [URL Options](Configuring#url-options) section in our configuration guide.
 
 ## Why is incomplete / cancelled order attributed to Nosto
 

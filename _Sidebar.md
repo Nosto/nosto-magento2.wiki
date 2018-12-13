@@ -5,7 +5,7 @@
   * [Migrating to Magento2](Migrating-to-Magento2)
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Advanced User Guide](Advanced-User-Guide)
-  * [Managing Blocks](https://github.com/Nosto/nosto-magento2/wiki/Managing-Blocks)
+  * [Managing Blocks](Managing-Blocks)
   * [Overriding or Extending Functionalities](Overriding-or-extending-functionalities)
     * [Overriding Product Data](Overriding-Product-Data)
       * [Excluding Products](Excluding-Products)

@@ -8,4 +8,4 @@ By default Nosto's Magento 2 extension uses Magento's newsletter subscription as
 
 <img width="758" alt="create_new_customer_account" src="https://user-images.githubusercontent.com/15191701/38088088-49ef30fc-3363-11e8-9287-d5b4911e23b0.png">
 
-If your store has a custom process for gathering marketing permissions or the default logic explained above doesn't fit for your store, you can override Nosto's extension to amend the behaviour. Please read more detailed instructions in our guide on [overriding the customer data](https://github.com/Nosto/nosto-magento2/wiki/Overriding-Customer-Data).
+If your store has a custom process for gathering marketing permissions or the default logic explained above doesn't fit for your store, you can override Nosto's extension to amend the behaviour. Please read more detailed instructions in our guide on [overriding the customer data](Overriding-Customer-Data).
