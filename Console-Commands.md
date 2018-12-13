@@ -1,4 +1,4 @@
-It is possible to use a console command to reconnect the account. This process can be handy when your deployments are automated.
+It is possible to use a console command to reconnect or remove the account. This process can be handy when your deployments are automated.
 
 ![2.12.0](https://img.shields.io/badge/nosto-2.12.0-red.svg)
 
@@ -55,4 +55,31 @@ bin/magento nosto:account:connect \
 --scope-code=STORE_VIEW_SCOPE_CODE --no-interaction
 ```
 ![image](https://user-images.githubusercontent.com/2778820/44573107-741c3380-a78e-11e8-909f-19620a62bf51.png)
+
+## Using the Console Command to Reconnect Your Existing Nosto Account
+
+This command is used to disconnect an existing account from your store.
+
+### Using the interactive mode
+
+- Open the terminal and head to you Magento installation path directory
+You can run:
+`bin/magento nosto:account:remove` and enter the interactive mode, where you will input the store view scope code.
+![image](https://user-images.githubusercontent.com/44775916/49924280-8a293d80-febe-11e8-8230-bf816efc1784.png)
+
+### Using the non-interactive mode
+
+In order to use this command with non-interactive installation scripts, you can also pass the parameter via the command line arguments. 
+
+#### Example of non-interactive command:
+```bash
+bin/magento nosto:account:remove \
+--scope-code=STORE_VIEW_SCOPE_CODE --no-interaction
+```
+
+![image](https://user-images.githubusercontent.com/44775916/49924701-9a8de800-febf-11e8-8789-6ab37d4a8f6c.png)
+
+
+
+
 
