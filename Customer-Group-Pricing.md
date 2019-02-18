@@ -14,17 +14,14 @@ By default, Magento 2 ships with a few canned customer groups as shown below
 
 The customer-group pricing is disabled by default. You can toggle the customer-group pricing tagging by navigating to the Nosto configuration page and toggling **Yes** for **Price Variation** under the  **Currency Setup** section.
 
-_Note: You need to disable Multi-Currency in order to Price Variation selection appear._
+*Note:* You need to disable Multi-Currency in order to Price Variation selection appear.
 
-_Note 2: You will need to request a full-reindex of your product catalog once you have toggled this feature on or off. You may also need to invalidate your full-page cache (FPC). Please contact support@nosto.com for the reindex request._
-
+*Note:* You will need to request a full-reindex of your product catalog once you have toggled this feature on or off. You may also need to invalidate your full-page cache (FPC). Please contact support@nosto.com for the reindex request.
 
 ![image](https://user-images.githubusercontent.com/2778820/47842898-a5d0fc80-ddc6-11e8-85cb-f61fc29017d4.png)
-
 
 ## Verifying
 
 Once you've enabled the customer-pricing group, you should be able to see the new product metadata collected by Nosto. 
 
 ![image](https://user-images.githubusercontent.com/2778820/47843614-d9ad2180-ddc8-11e8-9419-bd668fb1742a.png)
-
