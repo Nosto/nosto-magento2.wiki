@@ -34,9 +34,12 @@ The other-attributes section can be used to map custom attributes to the certain
 
 The feature-flags section can be used to toggle on/off different features. Certain features have a noticeable performance impact and you may need to toggle them off if you aren't leveraging the feature.
 
-![screen shot 2018-04-11 at 16 13 13](https://user-images.githubusercontent.com/2778820/38618795-4c7950d8-3da3-11e8-999b-c65fdcc348c8.png)
+![image](https://user-images.githubusercontent.com/2778820/53730987-14f85380-3e82-11e9-9ddc-6a9e65891bb9.png)
 
-###### Send Customer Data To Nosto
+##### Indexer Memory
+If you are running into issues with the indexer not finishing due to out of memory erros, in this flag you can configure the amount of memory that the Nosto Indexer is allowed to use.
+
+##### Send Customer Data To Nosto
 
 This option allow the merchant to enable/disable the sending of customer data to Nosto. If this option is disabled no customer tagging is done by Nosto.
 
