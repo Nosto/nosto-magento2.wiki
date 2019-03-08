@@ -62,3 +62,8 @@ In case the store view uses only one currency, you may set this value to `Single
 The `Disabled` option will prevent Nosto to do any currency conversion. This option should be used if you have a custom pricing handling setup.
 
 ![image](https://user-images.githubusercontent.com/2778820/42555862-4a901824-84f2-11e8-8105-c7a92bf1c25d.png)
+
+## Account Details and Tokens
+![image](https://user-images.githubusercontent.com/2778820/53960203-54c37300-40ee-11e9-9740-28a54b4a959e.png)
+
+After version `3.1.0` is now possible to retrieve all tokens and account id's used by Nosto via Magento admin panel.
