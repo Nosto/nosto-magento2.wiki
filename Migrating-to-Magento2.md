@@ -11,11 +11,11 @@ In some cases, you may reuse your existing Nosto account but if your account id 
 
 Prior to migrating to M2, you should check your product catalog for the following pitfalls.
 
-## Product IDs
+#### Product IDs
 
 The product identifiers must be the same after migration. If your product-ids are different, you will lose all the relational data. Nosto uses the product identifier to uniquely identify a product and it is that particular identifier which is the key to all relations.
 
-## Product URLs
+#### Product URLs
 
 Product URLs should stay the same in Magento 2 after the migration if possible. If you cannot prevent product URLs from changing you should apply _Moved Permanently (301)_ HTTP header for the old product URLs and redirect visitors to the new product URL.
 
