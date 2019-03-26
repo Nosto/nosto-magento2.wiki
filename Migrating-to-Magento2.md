@@ -29,4 +29,4 @@ If you are reusing an existing account, request our support personnel to initiat
 
 Any old orders tracked by Nosto will remain as-is any new orders will be handled automatically. This requires no action from you. 
 
-**Note:** Make sure to use at least version 2.7.0 of Nosto's Magento 2 extension. This version prefixes the order numbers to avoid order number collision with previous platform.
+**Note:** Make sure to use at least version 2.7.0 of Nosto's Magento 2 extension. This version prefixes the order numbers to avoid order number collision with the previous platform.
