@@ -34,7 +34,8 @@ The other-attributes section can be used to map custom attributes to the certain
 
 The feature-flags section can be used to toggle on/off different features. Certain features have a noticeable performance impact and you may need to toggle them off if you aren't leveraging the feature.
 
-![image](https://user-images.githubusercontent.com/2778820/53730987-14f85380-3e82-11e9-9ddc-6a9e65891bb9.png)
+![image](https://user-images.githubusercontent.com/2778820/55728238-61542780-5a1c-11e9-84dd-f365745de7b7.png)
+
 
 ##### Indexer Memory
 If you are running into issues with the indexer not finishing due to out of memory erros, in this flag you can configure the amount of memory that the Nosto Indexer is allowed to use.
@@ -42,6 +43,9 @@ If you are running into issues with the indexer not finishing due to out of memo
 ##### Send Customer Data To Nosto
 
 This option allow the merchant to enable/disable the sending of customer data to Nosto. If this option is disabled no customer tagging is done by Nosto.
+
+##### Add product published date to tagging
+Set this to `Yes` if you want to send the date a product has been added to Magento's catalog to Nosto.
 
 ### Enable custom fields
 ![image](https://user-images.githubusercontent.com/2778820/44519745-9bafc500-a6d6-11e8-91a0-5726b3601280.png)
