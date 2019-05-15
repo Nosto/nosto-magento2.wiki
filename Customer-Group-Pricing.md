@@ -2,7 +2,7 @@ Nosto supports pricing for customer-groups. Using the customer-groups feature al
 
 ![2.14.0](https://img.shields.io/badge/nosto-2.14.0-red.svg)
 
-**Note:** At the time of the writing, it isn't possible to use exchange-rates base multi-currency in conjunction with the customer-group pricing. They are mutually exclusive.
+**Note:** It isn't possible to use exchange-rates base multi-currency in conjunction with the customer-group pricing. They are mutually exclusive. Also note that the price variations are not supported in SKUs (configurable product variations). 
 
 The most common use case for customer-groups is for selling to other businesses. Typically, store's selling to businesses requires the user to be logged in. Once logged in, the store shows B2B prices, while normal customers see the retail price.
 
