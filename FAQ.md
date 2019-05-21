@@ -28,3 +28,57 @@ Nosto's Magento extension send information about an order to Nosto via tagging a
 If a merchant provides a possibility for offline payments (cash on delivery, invoice, cheque, etc.) or 3rd party payment gateways that do not redirect back to the store Nosto has no way of knowing if the payment has been fulfilled or not. These orders are also considered as valid unless they are cancelled within that 30 minutes window.
 
 More info about the attribution can be found from [here (Nosto's payment terms)](http://www.nosto.com/payment-terms/)
+
+## How to disable recommendation autoloading
+
+The minimum module version required for this feature is `3.6.1`. 
+If a merchant does not prefer to fetch the product recommendation data when the page is loaded, the autoload can be set to `false`. The solution is to fetch the product recommendation when the user scroll down to the slot.
+
+This is done by extending our module following our docs: [Overriding or extending functionalities](https://github.com/Nosto/nosto-magento2/wiki/Overriding-or-extending-functionalities)
+
+The logic followed is by adding an interceptor to our class, more info on interceptors can be found on [Magento documentation](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/plugins.html)
+
+Remember that the merchant still need to call `nostojs(function(api){api.loadRecommendations()})` when the user scroll to the recommendation slot.
+
+### Required files and configurations:
+
+#### 1. `app/code/My/Nosto/Block/Stub.php`
+```php 
+<?php
+
+namespace My\Nosto\Block;
+
+use Nosto\Nosto;
+use Nosto\Tagging\Block\Stub as NostoStub;
+
+class Stub
+{
+    /**
+     * Method called after isRecoAutoloadDisabled() is executed
+     * in order to override the return value
+     * 
+     * @param NostoStub $stub
+     * @return bool
+     */
+    public function afterIsRecoAutoloadDisabled(NostoStub $stub)
+    {
+        return true;
+    }
+}
+```
+
+#### 2. `app/code/My/Nosto/etc/di.xml`
+```xml
+<config>
+    <type name="Nosto\Tagging\Block\Stub">
+        <plugin name="my_nosto_stub_plugin" type="My\Nosto\Block\Stub" sortOrder="1" disabled="false" />
+    </type>
+</config>
+```
+
+
+Run the following commands to update the generated code in Magento's end 
+
+`bin/magento setup:update` 
+
+`bin/magento setup:di:compile`
