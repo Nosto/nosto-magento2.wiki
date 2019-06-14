@@ -1,6 +1,6 @@
 It is possible to use a console command to reconnect or remove the account. This process can be handy when your deployments are automated.
 
-![2.12.0](https://img.shields.io/badge/nosto-2.12.0-red.svg)
+![3.0.0](https://img.shields.io/badge/nosto-3.0.0-green.svg)
 
 ## Getting tokens from the Nosto Admin Panel.
 
