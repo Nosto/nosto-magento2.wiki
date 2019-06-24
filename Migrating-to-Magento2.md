@@ -19,7 +19,7 @@ The product identifiers must be the same after migration. If your product-ids ar
 
 Product URLs should stay the same in Magento 2 after the migration if possible. If you cannot prevent product URLs from changing you should apply _Moved Permanently (301)_ HTTP header for the old product URLs and redirect visitors to the new product URL.
 
-> **Note:** Handling the product URLs correctly is not crucial only for Nosto but for SEO point of view as well.
+**Note:** Handling the product URLs correctly is not crucial only for Nosto but for SEO point of view as well.
 
 ### Synchronising the Product Catalog
 
