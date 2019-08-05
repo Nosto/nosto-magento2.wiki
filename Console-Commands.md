@@ -56,7 +56,7 @@ bin/magento nosto:account:connect \
 ```
 ![image](https://user-images.githubusercontent.com/2778820/44573107-741c3380-a78e-11e8-909f-19620a62bf51.png)
 
-## Using the Console Command to Reconnect Your Existing Nosto Account
+## Using the Console Command to Remove Nosto account from your store view
 
 This command is used to disconnect an existing account from your store.
 
