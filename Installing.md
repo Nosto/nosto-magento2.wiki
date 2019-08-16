@@ -1,6 +1,6 @@
 ## PHP Requirements
 
-The Nosto Magento 2 extension requires at least PHP version 5.5.0 and it's also compatible with PHP >= 7.0.0
+The Nosto Magento 2 extension requires at least PHP version 7.0.0.
 
 ## Installing the extension
 
