@@ -33,5 +33,6 @@ Open Software License ("OSL") v3.0
 
 ## Dependencies
 
-Magento Community Edition v2.0.x >
-Magento Enterprise Edition v2.0.x >
+Magento Community Edition v2.1.x >
+
+Magento Enterprise Edition v2.1.x >
