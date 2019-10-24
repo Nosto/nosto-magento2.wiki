@@ -1,0 +1,24 @@
+## Product cache table
+
+From  version 4.0.0 Nosto uses a new table used to store and cache product data rather build it on the fly.
+
+The main focus on this table will be the control fields `is_dirty`, `in_sync` and the `product_data` field for the serialized product itself. 
+
+
+
+## Cache invalidation
+
+A new cron job is added as a fallback mechanism for invalidating the cached product data. By default the cron runs every hours and invalidates cached product data that has been updated more than 4 hours ago. The default maximum amount of invalidated products in one run is 1000. Invalidated products are rebuild and compared against the current cached product data.    
+
+You can easily change the default look back interval and the processing limit by overriding the injected values defined in `di.xml`.   
+
+```xml
+<type name="Nosto\Tagging\Cron\InvalidateCron">
+    <arguments>
+        <argument name="intervalHours" xsi:type="number">4</argument>
+        <argument name="productLimit" xsi:type="number">1000</argument>
+    </arguments>
+</type>
+```
+
+If want to disable the invalidate cron you can set the `productLimit` to 0. 
