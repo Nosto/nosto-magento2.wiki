@@ -1,4 +1,4 @@
-![4.0.0](https://img.shields.io/badge/nosto-4.4.0-green.svg)
+![4.0.0](https://img.shields.io/badge/nosto-4.0.0-green.svg)
 
 Nosto module for Magento 2 has introduced two brand new indexers to the existing magento indexers. These indexers are used to drastically improve the performance of synchronising the product catalog with Nosto.
 
