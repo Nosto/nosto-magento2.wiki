@@ -1,6 +1,6 @@
-## Product cache table
+![4.0.0](https://img.shields.io/badge/nosto-4.0.0-green.svg)
 
-From  version 4.0.0 Nosto uses a new table used to store and cache product data rather build it on the fly.
+From version 4.0.0 Nosto uses a new table used to store and cache product data rather than build it on the fly.
 
 The main focus on this table will be the control fields `is_dirty`, `in_sync` and the `product_data` field for the serialized product itself. 
 
