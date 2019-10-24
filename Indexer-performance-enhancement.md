@@ -66,10 +66,12 @@ MAGE_INDEXER_THREADS_COUNT=3 php -f bin/magento indexer:reindex nosto_index_prod
 ```
 
 
-## Advices
+## Best Practices
+ 
+We recommend the following best practices for Nosto indexers. 
 
-We strongly advice that both indexer modes are set to `Update by Schedule` for better performance.  This will also make the indexers independent from each other.
-
+* We strongly advise that both indexer modes are set to `Update by Schedule` for better performance.  This will also make the indexers independent from each other.
+* If you have multiple store views, we recommend that you enable multi-dimensional indexing for **both** indexers. 
 
 ## Cache invalidation
 
