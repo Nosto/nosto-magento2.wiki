@@ -80,17 +80,21 @@ MAGE_INDEXER_THREADS_COUNT=3 php -f bin/magento indexer:reindex nosto_index_prod
 We strongly advice that both indexer modes are set to `Update by Schedule` for better performance.  This will also make the indexers independent from each other.
 
 
+## Cache invalidation
 
-## Cronjob
+A new cron job is added as a fallback mechanism for invalidating the cached product data. By default the cron runs every hours and invalidates cached product data that has been updated more than 4 hours ago. The default maximum amount of invalidated products in one run is 1000. Invalidated products are rebuild and compared against the current cached product data.    
 
-A new cron job is added as a fallback mechanism for products that have not been updated in a long time from the Magento side. 
+You can easily change the default look back interval and the processing limit by overriding the injected values defined in `di.xml`.   
 
-Basically the cron runs every hour and checks that have not been in x number of hours will be marked as dirty. This works as a expire mechanism for
+```xml
+<type name="Nosto\Tagging\Cron\InvalidateCron">
+    <arguments>
+        <argument name="intervalHours" xsi:type="number">4</argument>
+        <argument name="productLimit" xsi:type="number">1000</argument>
+    </arguments>
+</type>
+```
 
-caching products in our table. The timeframe for which a product should be considered as expired can be set by the merchant.
-
-//ToDo add command for cron and changing the time
-
-
+If want to disable the invalidate cron you can set the `productLimit` to 0. 
 
 ## Troubleshooting
