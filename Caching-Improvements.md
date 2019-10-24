@@ -2,11 +2,9 @@
 
 From version 4.0.0 Nosto uses a new table used to store and cache product data rather than build it on the fly.
 
-The main focus on this table will be the control fields `is_dirty`, `in_sync` and the `product_data` field for the serialized product itself. 
+The cache contains the serialized Nosto product. As Nosto tags, the current product's metadata on the product pages, the cache ensures that the product is simply read from the cache and does not lead to redundant MySQL queries.
 
-
-
-## Cache invalidation
+### Cache invalidation
 
 A new cron job is added as a fallback mechanism for invalidating the cached product data. By default the cron runs every hours and invalidates cached product data that has been updated more than 4 hours ago. The default maximum amount of invalidated products in one run is 1000. Invalidated products are rebuild and compared against the current cached product data.    
 
