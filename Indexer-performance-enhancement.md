@@ -1,20 +1,8 @@
 ![4.0.0](https://img.shields.io/badge/nosto-4.0.0-green.svg)
 
-Nosto module for Magento 2 has introduced two brand new indexers to the existing magento indexers. These indexers are used to drastically improve the performance of synchronising the product catalog with Nosto.
+Nosto module for Magento 2 has introduced two brand new indexers to the existing Magento indexers. These indexers are used to drastically improve the performance of synchronising the product catalog with Nosto.
 
 The indexers can be found by navigating to the Index Management view in the Magento settings.
-
-
-
-## Product cache table
-
-From  version 4.0.0 Nosto uses a new table used to store and cache product data rather build it on the fly.
-
-The main focus on this table will be the control fields `is_dirty`, `in_sync` and the `product_data` field for the serialized product itself. 
-
-
-
-## Indexer flow
 
 The two indexers are named `InvalidateIndexer` and `DataIndexer`. 
 
@@ -72,6 +60,18 @@ We recommend the following best practices for Nosto indexers.
 
 * We strongly advise that both indexer modes are set to `Update by Schedule` for better performance.  This will also make the indexers independent from each other.
 * If you have multiple store views, we recommend that you enable multi-dimensional indexing for **both** indexers. 
+
+
+
+
+
+## Product cache table
+
+From  version 4.0.0 Nosto uses a new table used to store and cache product data rather build it on the fly.
+
+The main focus on this table will be the control fields `is_dirty`, `in_sync` and the `product_data` field for the serialized product itself. 
+
+
 
 ## Cache invalidation
 
