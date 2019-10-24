@@ -75,7 +75,7 @@ MAGE_INDEXER_THREADS_COUNT=3 php -f bin/magento indexer:reindex nosto_index_prod
 
 ## Advices
 
-We strongly advice that both indexer modes are set to `Update by Schedule` for better performance.  This will also make the indexers indipendent from each other.
+We strongly advice that both indexer modes are set to `Update by Schedule` for better performance.  This will also make the indexers independent from each other.
 
 
 
