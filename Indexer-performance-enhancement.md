@@ -44,11 +44,13 @@ Nosto Product Index Data :                         none
 Nosto Product Data Invalidator:                    none
 ```
 
-2. Set the indexers dimension mode to `store`
+2. Set the indexer mode for **both** to `store`
 
 ```shell
 bin/magento indexer:set-dimensions-mode nosto_index_product_data store
 Dimensions mode for indexer "Nosto Product Index Data " was changed from 'none' to 'store'
+
+```
 
 ```shell
 bin/magento indexer:set-dimensions-mode nosto_index_product_invalidate store
@@ -57,7 +59,8 @@ Dimensions mode for indexer "Nosto Product Data Invalidator" was changed from 'n
 
 3. Make sure that the number of threads declared in the env variable `MAGE_INDEXER_THREADS_COUNT` is equal to the max number of stores.
 
-For testing purposes it can be declared in the cli, like:
+For testing purposes, it can be declared in the CLI, like:
+
 ```shell
 MAGE_INDEXER_THREADS_COUNT=3 php -f bin/magento indexer:reindex nosto_index_product_data
 ```
