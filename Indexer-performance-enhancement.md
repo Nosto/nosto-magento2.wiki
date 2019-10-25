@@ -6,7 +6,7 @@ The indexers can be found by navigating to the Index Management view in the Mage
 
 The two indexers are named `InvalidateIndexer` and `DataIndexer`. 
 
-The main focus of the first indexer is to listen for product changes from Magento. In case a product is updated, the indexer will sign the product as dirty in the cached product table. 
+The main focus of the first indexer is to listen for product changes from Magento. In case a product is updated, the indexer will sign the product as dirty in the [cached product table](https://github.com/Nosto/nosto-magento2/wiki/Caching-Improvements). 
 
 The second indexer will listen for changes inside the product cache table itself. When a table entry is set to dirty, the DataIndexer will check and compare that the product has changed. 
 
@@ -60,3 +60,8 @@ We recommend the following best practices for Nosto indexers.
 
 * We strongly advise that both indexer modes are set to `Update by Schedule` for better performance.  This will also make the indexers independent from each other.
 * If you have multiple store views, we recommend that you enable multi-dimensional indexing for **both** indexers.
+
+
+## Troubleshoot
+
+For troubleshooting the indexer please follow the [troubleshoot wiki].(https://github.com/Nosto/nosto-magento2/wiki/Indexer-troubleshooting)
