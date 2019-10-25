@@ -64,4 +64,4 @@ We recommend the following best practices for Nosto indexers.
 
 ## Troubleshoot
 
-For troubleshooting the indexer please follow the [troubleshoot wiki].(https://github.com/Nosto/nosto-magento2/wiki/Indexer-troubleshooting)
+For troubleshooting the indexer please follow the [troubleshoot wiki](https://github.com/Nosto/nosto-magento2/wiki/Indexer-troubleshooting).
