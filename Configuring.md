@@ -57,6 +57,8 @@ This option comes enabled by default. In case the merchant wants to completely h
 The `attributes to tags` section can be used to add certain product attributes into the tags field of the product tagging. Doing so, will allow those properties to be used when building a recommendation template. <br>
 You can select multiple attributes holding control key.
 
+These attributes will be also sent as custom fields to Nosto.
+
 ![image](https://user-images.githubusercontent.com/2778820/42555072-be4025be-84ef-11e8-91df-e4328277f2fa.png)
 
 ## Currency Setup
