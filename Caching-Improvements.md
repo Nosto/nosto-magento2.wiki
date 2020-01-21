@@ -20,3 +20,5 @@ You can easily change the default look back interval and the processing limit by
 ```
 
 If want to disable the invalidate cron you can set the `productLimit` to 0. 
+
+Remember that you must run `bin/magento setup:di:compile` for any changes done in the configuration files to take affect. 
