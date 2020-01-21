@@ -159,3 +159,5 @@ Run the following commands to update the generated code in Magento's end <br>
 `bin/magento module:enable --clear-static-content My_Nosto`
 
 `bin/magento setup:upgrade`
+
+As of module version 4.0.0 [Nosto product data is cached in database](https://github.com/Nosto/nosto-magento2/wiki/Caching-Improvements) and for this you must run full reindex (`bin/magento indexer:reindex nosto_index_product_invalidate`) in order for the changes to be reflected to Nosto.
