@@ -5,6 +5,13 @@ If you are having issues with indexing you want to first enable Magento's debug 
 ## Indexer is not keeping up with product updates
 If you are frequently updating massive amount of products (for example via API or import) there's a chance that the indexer cannot process the previous update before the next update batch is executed. In these cases we recommend [parallelising the indexer](https://github.com/Nosto/nosto-magento2/wiki/Indexer-performance-enhancement#indexer-parallelisation).        
 
+## Data indexer is blocking other Magento indexers
+If the data indexing process is too slow even after [parallelising the indexing process](https://github.com/Nosto/nosto-magento2/wiki/Indexer-troubleshooting#indexer-is-not-keeping-up-with-product-updates) you can set the product cache building process to be ran in a cron job. This way the sometimes heavy operation of building product cache would not affect other Magento indexers. Please keep in mind that if you set the product building to be done in a cron job you cannot utilise the parallelisation and the product synchronisation to Nosto will be slower due to this. 
+
+You can switch the product cache to to a cron from Nosto module's settings (Stores > Services > Nosto). 
+
+![Configuration___Settings___Stores___Magento_Admin](https://user-images.githubusercontent.com/15191701/72806875-c7820200-3c5e-11ea-905a-afb06363e6c9.png)
+
 ## Warning about `innodb_buffer_pool_size`
 You will most likely see this warning in your Magento logs if you've installed MySQL using the defaults. To get rid of this warning we recommend increasing `innodb_buffer_pool_size` on you MySQL server configuration. You can find more info about indexer optimization from [the official Magento documentation](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/indexer-batch.html). 
 
