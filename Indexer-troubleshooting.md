@@ -22,4 +22,7 @@ You can also see the amount of products that are out of sync ("Products Out Of S
  
 ![Configuration___Settings___Stores___Magento_Admin](https://user-images.githubusercontent.com/15191701/67567284-4f28a500-f732-11e9-976d-1c587d317b45.png)
 
+## Bulk attribute updates not synchronized to Nosto
+If you have the indexers running on mode "Update by save" the bulk operations are not automatically reflected to Nosto. This is due to how Magento processes bulk updates internally. 
 
+It is highly recommended to run all indexers in mode "Update by schedule".
