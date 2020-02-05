@@ -16,6 +16,23 @@ To further optimise the process, the module makes use of [message queues](https:
 
 All the products that have been rebuilt will be divided into batches and passed as messages to queue processor which will take care of sending the data and set the product as in_sync after it's a success.
 
+## Manually Running the Indexer
+
+You can run a full reindex of the product catalog by using Magento's built-in CLI indexer. 
+After version 4.0.0, Nosto extension makes use of two indexers.
+
+To reindex all products, re-run both indexers:
+ - Invalidate indexer
+```bash
+bin/magento indexer:reset nosto_index_product_invalidate
+bin/magento indexer:reindex nosto_index_product_invalidate
+```
+
+- Product data indexer
+```bash
+bin/magento indexer:reset nosto_index_product_data
+bin/magento indexer:reindex nosto_index_product_data
+```
 
 ## Indexer Parallelisation
 
