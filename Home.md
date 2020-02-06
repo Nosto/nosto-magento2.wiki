@@ -36,3 +36,5 @@ Open Software License ("OSL") v3.0
 Magento Community Edition v2.1.x > v2.3.2
 
 Magento Enterprise Edition v2.1.x > v2.3.2
+
+From version 4.0.0 of this extension, the minimal Magento 2 required version is 2.2.6
