@@ -1,4 +1,4 @@
-From this article you can find a checklist what to take into account when you upgrade to Nosto module version > 4.0.0.
+From this article you can find a checklist what to take into account when you upgrade to Nosto module version >= 4.0.0.
 
 ### Upgrade only Nosto module
 
