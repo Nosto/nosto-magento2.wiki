@@ -5,6 +5,7 @@
 * [Configuring](Configuring)
 * Guides
   * [Migrating to Magento2](Migrating-to-Magento2)
+  * [Upgrading to >= 4.0.0](Upgrading-to---4.0.0)
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Advanced User Guide](Advanced-User-Guide)
   * [Managing Blocks](Managing-Blocks)
