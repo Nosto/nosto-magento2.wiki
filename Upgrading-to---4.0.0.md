@@ -2,7 +2,7 @@ From this article you can find a checklist what to take into account when you up
 
 ### Upgrade only Nosto module
 
-It's recommended not to upgrade any other modules at the same time when upgrading Nosto module to version > 4.0.0. If other module upgrades alter the product data it might lead into a full re-index of Nosto product data during the module upgrade process. With large catalog and multiple store views the full re-index might take hours to complete.
+It's recommended not to upgrade any other modules at the same time when upgrading Nosto module to version >= 4.0.0. If other module upgrades alter the product data it might lead into a full re-index of Nosto product data during the module upgrade process. With large catalog and multiple store views the full re-index might take hours to complete.
 
 ### Run the setup commands
 
